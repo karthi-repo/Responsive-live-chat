@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Live Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat">
+    <header class="chat-header">
+      <div>
+        <h1>Customer Live Chat</h1>
+        <span class="status">Support Online</span>
+      </div>
+      <button type="button" id="clearBtn" class="btn-secondary">Clear</button>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="msg support">
+        <span class="sender">Support</span>
+        <p>Hello! How can we help you today?</p>
+        <span class="time" id="welcomeTime"></span>
+      </div>
+    </section>
+
+    <form id="chatForm" class="chat-form" novalidate>
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Type a message..."
+        autocomplete="off"
+      >
+      <button type="submit">Send</button>
+    </form>
+    <p id="errorMsg" class="error" role="alert"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
